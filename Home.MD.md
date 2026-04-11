@@ -1,4 +1,4 @@
-# Team TBD's Wiki
+# Team Four Corners' Wiki
 ---
 
 ## Team Theme Music
@@ -17,19 +17,9 @@ TBD
 
 ## Team Logo
 
-<svg width="200" height="200" xmlns="http://www.w3.org/2000/svg">
-  <rect width="200" height="200" rx="20" fill="#e0e0e0"/>
-  <rect x="10" y="10" width="180" height="180" rx="15" fill="none" 
-        stroke="#999" stroke-width="3" stroke-dasharray="8,4"/>
-  <text x="100" y="95" font-family="monospace" font-size="14" 
-        fill="#888" text-anchor="middle">TEAM LOGO</text>
-  <text x="100" y="115" font-family="monospace" font-size="11" 
-        fill="#aaa" text-anchor="middle">[PLACEHOLDER]</text>
-</svg>
+<img src="https://raw.githubusercontent.com/StanfordCS194/spr26-Team-29/8738a314fd6f6e2e857a9e5455184de873068948/assets/FourCornersLogo.svg" width="120" />
 
-
-
-> *Logo represents [brief meaning or vibe — e.g., "our love of coffee and clean code"]*
+_Craft the four corners that speak for themselves._
 
 ---
 
