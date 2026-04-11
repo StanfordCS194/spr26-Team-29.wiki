@@ -35,7 +35,7 @@ TBD
 
 ## Meet the Team
 
-| <img src="https://monaanvari.github.io/Portfolio.github.io/images/profile.PNG" width="120" height="120"><br>**Mona Anvari** | <img src="./assets/member2.jpg" width="120" height="120"><br>**Name** | 
+| <img src="https://monaanvari.github.io/Portfolio.github.io/images/profile.PNG" width="120" height="120"><br>**Mona Anvari** | <img src="https://media.licdn.com/dms/image/v2/D5603AQHQk7AVMTg8GQ/profile-displayphoto-scale_400_400/B56Zp_mdI5G4Ag-/0/1763077379026?e=1777507200&v=beta&t=nPnzO2Ewv-MbaitfCUIMnAN7C6UvU-DsdyT2zYMqOic" width="120" height="120"><br>**Andrew Ye** | 
 |:---:|:---:|
 ---
 
@@ -44,12 +44,15 @@ TBD
 | Member | Skills | Personal Traits | Desired Growth | Weaknesses |
 |----------------|--------|-----------------|----------------|------------|
  | Mona Anvari|Machine Learning, NLP, Python, AI systems, Full-stack Development(JavaScript, React, Node) , Python, C/C++, Robot autonomy, Statistical analysis, Research & technical writing|Deliberate thinker, big-picture oriented, interdisciplinary, strong written communicator|Hardware integration, rapid prototyping, CAD/physical systems, project Management|Prefers deliberate, asynchronous processing over on-the-spot decisions; not a weakness in output quality — often yields more thorough results — but requires team awareness around meeting structure and decision timelines.
-
+ | Andrew Ye|Machine learning, systems, statistics, math |Team player|Software design principles|Frequent context-switcher
 ---
 
 ## Expertise Gaps
 
 The following areas will need filling as the project scales:
+- Design synthesis
+- UI/UX
+- Human centered design
 
 ---
 
@@ -58,6 +61,7 @@ The following areas will need filling as the project scales:
 | Member | Email | GitHub | Role |
 |--------|-------|--------|------|
 | **Mona Anvari** | monaavr@stanford.edu | [@monaanvari](https://github.com/monaanvari) | <Roles> |
+| **Andrew Ye** | ye@stanford.edu | [@andrewlye](https://github.com/andrewlye) | <Roles> |
 ---
 
 ## Team Communication
