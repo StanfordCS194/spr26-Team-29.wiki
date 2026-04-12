@@ -42,7 +42,6 @@ _Craft the four corners that speak for themselves._
 The following areas will need filling as the project scales:
 - Design synthesis
 - UI/UX
-- Human centered design
 
 ---
 
