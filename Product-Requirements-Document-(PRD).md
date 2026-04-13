@@ -1,6 +1,6 @@
 # PRD for FourCorners 
 
-[Link to Document](https://docs.google.com/document/d/1OJo5Ah2vtN5vrO6DxGqO-Twsk1_mz0ADaBRLYvWJSYI/edit?usp=sharing)
+[Link to Document](https://docs.google.com/document/d/1OJo5Ah2vtN5vrO6DxGqO-Twsk1_mz0ADaBRLYvWJSYI/edit?usp=sharing) (most up to date)
 
 # Version History
 
