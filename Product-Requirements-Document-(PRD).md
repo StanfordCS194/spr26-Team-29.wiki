@@ -1,5 +1,7 @@
 # PRD for FourCorners 
 
+[Link to Document](https://docs.google.com/document/d/1OJo5Ah2vtN5vrO6DxGqO-Twsk1_mz0ADaBRLYvWJSYI/edit?usp=sharing)
+
 # Version History
 
 Last Updated April 12, 2026
